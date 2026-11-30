@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sambhav Chauhan | Developer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #111c32;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            padding: 100px 8%;
+            text-align: center;
+            background: linear-gradient(135deg, #111c32, #172554);
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            max-width: 650px;
+            margin: 10px auto;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 11px 24px;
+            background: #0284c7;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .button:hover {
+            background: #0369a1;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        section h2 {
+            color: #38bdf8;
+            font-size: 28px;
+            margin-bottom: 22px;
+        }
+
+        .about-text {
+            max-width: 850px;
+            color: #cbd5e1;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 18px;
+        }
+
+        .skill-card, .project-card {
+            background: #172338;
+            padding: 22px;
+            border: 1px solid #263750;
+            border-radius: 10px;
+        }
+
+        .skill-card h3, .project-card h3 {
+            color: #7dd3fc;
+            margin-bottom: 10px;
+        }
+
+        .skill-card p, .project-card p {
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card a {
+            display: inline-block;
+            margin-top: 15px;
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .project-card a:hover {
+            text-decoration: underline;
+        }
+
+        .roadmap {
+            background: #111c32;
+            border-radius: 10px;
+            padding: 25px;
+        }
+
+        .roadmap a, .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .contact p {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: #111c32;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin: 0 10px 0 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Portfolio</h2>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#roadmap">Roadmap</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Hi, I'm <span>Sambhav Chauhan</span></h1>
+        <p>
+            BCA Artificial Intelligence and Data Science Student
+            at K.R. Mangalam University.
+        </p>
+        <p>
+            Exploring Python, Data Science, Web Development and AI/ML
+            through practical learning and projects.
+        </p>
+        <a class="button" href="#projects">Explore My Projects</a>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p class="about-text">
+            I am a first-year BCA AI and Data Science student at
+            K.R. Mangalam University, Gurugram, with an expected
+            graduation year of 2029. I am interested in programming,
+            data analysis and artificial intelligence.
+            <br><br>
+            I am developing my technical skills through coursework,
+            hands-on laboratory assignments and personal projects.
+            My current focus is strengthening my Python, Git,
+            Linux and web development fundamentals.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>Python — Beginner</p>
+                <p>HTML, CSS and JavaScript — Fundamentals</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Developer Tools</h3>
+                <p>Git and GitHub</p>
+                <p>VS Code</p>
+                <p>Linux Terminal and Bash</p>
+                <p>Postman</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Learning Areas</h3>
+                <p>Data Handling</p>
+                <p>Data Visualization</p>
+                <p>Feature Engineering</p>
+                <p>Artificial Intelligence and Machine Learning</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects">
+
+            <div class="project-card">
+                <h3>E-commerce Sales Analytics</h3>
+                <p>
+                    A data analytics project focused on exploring
+                    e-commerce sales data and presenting insights
+                    through an interactive dashboard.
+                </p>
+                <a href="https://github.com/sambhavwv/ecommerce-sales-analytics"
+                   target="_blank">View on GitHub →</a>
+            </div>
+
+            <div class="project-card">
+                <h3>CSE103 Lab Repository</h3>
+                <p>
+                    A repository demonstrating Git and GitHub workflows,
+                    project organisation, Python files and documentation
+                    as part of my CS Fundamentals lab work.
+                </p>
+                <a href="https://github.com/sambhavwv/cse103-lab-LAB3"
+                   target="_blank">View on GitHub →</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Developer Portfolio</h3>
+                <p>
+                    My personal portfolio repository containing
+                    my profile information, learning roadmap
+                    and portfolio website.
+                </p>
+                <a href="https://github.com/sambhavwv/developer-portfolio"
+                   target="_blank">View on GitHub →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="roadmap">
+        <h2>Learning Roadmap</h2>
+
+        <div class="roadmap">
+            <p>
+                I am following a six-semester learning roadmap
+                focused on building strong programming fundamentals
+                and progressing towards Data Science and AI/ML.
+            </p>
+            <br>
+            <p>
+                My long-term project goal is to develop an
+                E-commerce Sales Forecasting and Customer
+                Segmentation project.
+            </p>
+            <br>
+            <a href="https://github.com/sambhavwv/developer-portfolio/blob/main/LEARNING_ROADMAP.md"
+               target="_blank">View My Full Learning Roadmap →</a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/sambhavwv" target="_blank">
+                github.com/sambhavwv
+            </a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/sambhav-chauhan-08a116374"
+               target="_blank">View LinkedIn Profile</a>
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:sambhavchauhan1808@gmail.com">
+                sambhavchauhan1808@gmail.com
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Sambhav Chauhan | Developer Portfolio</p>
+        <p>BCA AI & Data Science | K.R. Mangalam University</p>
+    </footer>
+
+</body>
+</html>
